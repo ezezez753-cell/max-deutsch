@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>ماكس</title>
+<meta name="description" content="تعلم الألماني بالمصري مع ماكس">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ماكس">
+<meta name="theme-color" content="#F2F3F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161A" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<button id="update" type="button" hidden>فيه نسخة جديدة من ماكس. دوس للتحديث</button>
+<main id="app" class="screen"></main>
+<nav id="tabs" aria-label="الشاشات" hidden></nav>
+<div id="session" class="full" role="dialog" aria-modal="true" aria-label="جلسة" hidden></div>
+<div id="sheet" class="full" role="dialog" aria-modal="true" aria-label="وضع المواصلات" hidden></div>
+<div id="toast" role="status" hidden></div>
+<noscript>ماكس محتاج JavaScript عشان يشتغل.</noscript>
+<script src="data/resources.js"></script>
+<script src="data/a1.js"></script>
+<script src="js/store.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/gemini.js"></script>
+<script src="js/exercises.js"></script>
+<script src="js/review.js"></script>
+<script src="js/max.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
